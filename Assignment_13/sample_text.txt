@@ -1,0 +1,16 @@
+============================================================
+COMPUTER NETWORKS LAB - ASSIGNMENT 7
+UDP BERKELEY SOCKET FILE TRANSFER PROTOCOL
+============================================================
+
+This is a demonstration text file transferred using UDP Berkeley Sockets.
+
+Features of UDP File Transfer:
+1. Connectionless datagram transmission using DatagramSocket & DatagramPacket.
+2. Low overhead compared to TCP headers.
+3. Categorized processing for Script, Text, Audio, and Video files.
+4. Stop-and-Wait ACK-based reliability layer built over UDP datagrams.
+5. Works seamlessly across wired Ethernet and wireless Wi-Fi local networks.
+
+End of sample text transmission.
+============================================================

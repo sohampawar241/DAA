@@ -1,0 +1,3 @@
+Hello There!
+This is a sample text file to demonstrate TCP document and text file transfer.
+Everything is transferred cleanly and accurately over sockets.
